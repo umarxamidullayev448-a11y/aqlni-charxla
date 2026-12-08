@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AQLNI CHARXLA</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" id="bHome" href="#">🧠 <b>AQLNI CHARXLA</b></a>
+  <nav>
+    <button id="bCat">📚 Katalog</button>
+    <button id="bRes">🏆 Natijalar</button>
+    <button id="bSnd" title="Ovoz">🔊</button>
+    <button id="bThm" title="Dark/Light">🌙</button>
+  </nav>
+</header>
+<main>
+  <section id="home" class="scr hero">
+    <div class="logoBig">🧠</div>
+    <h1>AQLNI CHARXLA</h1>
+    <p class="slogan">Miyangni sinab ko‘r, bilimingni charxla!</p>
+    <button class="btn big" id="bStart">🚀 Boshlash</button>
+  </section>
+  <section id="setup" class="scr hid">
+    <h2>Yoshingni tanla</h2>
+    <div id="ages" class="grid"></div>
+    <div class="card">
+      <label for="uname"><b>Username</b></label>
+      <input id="uname" maxlength="20" placeholder="Masalan: Ali" autocomplete="off">
+      <p id="err" class="err"></p>
+      <button class="btn" id="bGo">Davom etish ➜</button>
+    </div>
+  </section>
+  <section id="catalog" class="scr hid">
+    <h2 id="welcome"></h2>
+    <div id="games" class="grid"></div>
+  </section>
+  <section id="game" class="scr hid"></section>
+  <section id="stats" class="scr hid"></section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
